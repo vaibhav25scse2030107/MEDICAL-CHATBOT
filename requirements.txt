@@ -1,0 +1,8 @@
+scikit-learn
+pandas
+pyttsx3
+streamlit
+fpdf
+qrcode[pil]
+pymongo
+python-dotenv

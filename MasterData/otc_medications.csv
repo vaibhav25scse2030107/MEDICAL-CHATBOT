@@ -1,0 +1,71 @@
+Medication,Uses,Notes,Symptoms
+Esomeprazole,"Heartburn, acid reflux, stomach ulcers",Proton pump inhibitor,"acidity,stomach_pain"
+Famotidine,"Heartburn, acid indigestion, sour stomach",Acid reducer,"acidity,stomach_pain"
+Fexofenadine,"Allergy, hay fever, hives",Non-drowsy option,"runny_nose,itching,skin_rash"
+Fiber supplement,"Constipation, diarrhea, cholesterol",Various forms,"constipation,diarrhoea"
+Ginger,"Nausea, motion sickness, stomach pain",Herbal supplement,"nausea,vomiting,stomach_pain"
+Glucomannan,"Weight loss, constipation, appetite suppressant",Fiber supplement,constipation
+Glucosamine,"Joint health, osteoarthritis, knee pain",Herbal supplement,"joint_pain,knee_pain"
+Guaifenesin,"Chest congestion, cough, mucus relief",Drink plenty of fluids,"cough,chest_pain,congestion"
+Guar gum,"Fiber supplement, prebiotic, constipation",Prebiotic,constipation
+Honey,"Cough, sore throat",Not for infants under 1 year,cough
+Hydrocortisone cream,"Skin irritation, itching, rash, eczema",For external use only,"itching,skin_rash"
+Ibuprofen,"Pain, inflammation, headache, back pain, toothache, menstrual cramps, muscle aches, minor arthritis, fever",May irritate stomach,"headache,muscle_pain,joint_pain,back_pain"
+Inulin,"Fiber supplement, prebiotic, constipation",Prebiotic,constipation
+Kaolin,"Diarrhea, upset stomach",Use as directed,diarrhoea
+Lansoprazole,"Heartburn, acid reflux, stomach ulcers",Proton pump inhibitor,"acidity,stomach_pain"
+Licorice root,"GI health, cough, sore throat",Herbal supplement,"cough,acidity"
+Lidocaine,"Local pain, sunburn, hemorrhoids, minor burns",Topical anesthetic,"skin_rash,itching"
+Loperamide,"Diarrhea, loose stools",Do not use with fever or blood in stool,diarrhoea
+Loratadine,"Allergy, hay fever, hives",Non-drowsy option,"runny_nose,itching,skin_rash"
+Magnesium,"Muscle cramps, migraine prevention, constipation",Supplement,"muscle_pain,headache,constipation"
+Magnesium citrate,"Constipation, muscle cramps",Supplement,constipation
+Magnesium hydroxide,"Constipation, heartburn, upset stomach",May cause diarrhea,"constipation,acidity"
+Magnesium oxide,"Constipation, heartburn",Supplement,"constipation,acidity"
+Marshmallow root,"GI health, sore throat",Herbal supplement,acidity
+Meclizine,"Motion sickness, vertigo, nausea",May cause drowsiness,"nausea,vomiting"
+Melatonin,"Sleep aid, jet lag, insomnia",May cause drowsiness,fatigue
+Menthol,"Muscle pain, joint pain, headache (topical)",Topical analgesic,"muscle_pain,joint_pain,headache"
+Menthol lozenges,"Sore throat, cough, mouth pain",Soothing,cough
+Methylcellulose,"Constipation, diarrhea, irritable bowel syndrome",Fiber supplement,"constipation,diarrhoea"
+Methylsulfonylmethane,"Joint health, muscle pain",Supplement,"joint_pain,muscle_pain"
+Mineral oil,"Constipation, stool softening",Use short term only,constipation
+N-acetylcysteine,"Mucus thinning, cough",Supplement,cough
+Naproxen,"Pain, inflammation, headache, back pain, toothache, menstrual cramps, muscle aches, minor arthritis, fever",Longer acting NSAID,"headache,muscle_pain,joint_pain,back_pain"
+Neomycin,"Minor cuts, scrapes, burns",Topical antibiotic,skin_rash
+Omeprazole,"Heartburn, acid reflux, stomach ulcers",Proton pump inhibitor,"acidity,stomach_pain"
+Oral rehydration salts,"Dehydration, diarrhea, vomiting",WHO formula,"diarrhoea,vomiting,nausea"
+Papain,"Digestion, inflammation",Enzyme supplement,stomach_pain
+Pedialyte,"Dehydration, diarrhea, vomiting",Brand of electrolyte solution,"diarrhoea,vomiting,nausea"
+Peppermint oil,"GI upset, stomach pain, irritable bowel syndrome",Herbal supplement,stomach_pain
+Petrolatum,"Minor skin irritation, dry skin, chapped lips",Barrier cream,"skin_rash,itching"
+Phenylephrine,"Nasal congestion, sinus pressure",Less effective than pseudoephedrine,congestion
+Polyethylene glycol,"Constipation, bowel prep",Use as directed,constipation
+Polymyxin B,"Minor cuts, scrapes, burns",Topical antibiotic,skin_rash
+Pramoxine,"Itching, minor pain, hemorrhoids",Topical anesthetic,itching
+Prebiotic,"GI health, constipation, fiber supplement",Fiber supplement,constipation
+Probiotic,"GI health, diarrhea, IBS, bloating",Live bacteria,"diarrhoea,stomach_pain"
+Pseudoephedrine,"Nasal congestion, sinus pressure, sinus headache",May raise blood pressure,"congestion,headache"
+Psyllium,"Constipation, diarrhea, irritable bowel syndrome",Fiber supplement,"constipation,diarrhoea"
+Psyllium husk,"Weight loss, constipation, cholesterol",Fiber supplement,constipation
+Quercetin,"Antioxidant, allergy",Supplement,runny_nose
+Ranitidine,"Heartburn, acid indigestion, sour stomach",Withdrawn in some countries,acidity
+Salicylic acid,"Acne, warts, psoriasis, dandruff",Topical treatment,skin_rash
+Saline nasal spray,"Nasal dryness, congestion, sinus care",Safe for most ages,"congestion,runny_nose"
+Scopolamine,"Motion sickness, nausea, vomiting",Prescription patch,"nausea,vomiting"
+Senna,"Constipation, bowel prep",Stimulant laxative,constipation
+Senna tea,Constipation,Herbal tea,constipation
+Serrapeptase,"Sinus health, inflammation",Supplement,congestion
+Silver sulfadiazine,"Burns, minor wounds",Topical antibiotic,skin_rash
+Simethicone,"Gas relief, bloating, stomach pain",Generally well tolerated,stomach_pain
+Slippery elm,"GI health, sore throat",Herbal supplement,acidity
+Sodium bicarbonate,"Heartburn, indigestion, upset stomach",Short-term use,acidity
+Tretinoin,"Acne, wrinkles",Prescription retinoid,skin_rash
+Triple antibiotic ointment,"Minor cuts, scrapes, burns",Combination product,skin_rash
+Turmeric,"Inflammation, joint pain",Herbal supplement,"joint_pain,muscle_pain"
+Urea cream,"Dry skin, calluses, eczema",Moisturizer,"skin_rash,itching"
+Valerian root,"Sleep aid, anxiety, stress",Herbal supplement,fatigue
+Vitamin B6,"Nausea in pregnancy, nerve health",Supplement,nausea
+Wheat dextrin,"Fiber supplement, prebiotic, constipation",Prebiotic,constipation
+Zinc lozenges,"Cold symptoms, sore throat",May shorten duration,cough
+Zinc oxide,"Diaper rash, minor burns, skin irritation",Barrier cream,skin_rash
